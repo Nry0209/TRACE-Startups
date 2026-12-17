@@ -1,0 +1,3 @@
+# Place startup logo image files (.png, .jpg, .jpeg, .svg, .webp) in this folder.
+# You can reference them in Startups.csv as `/logos/filename.png`, `filename.png`,
+# or use a brand name (e.g., `Tickpop`) matching `tickpop.png` in this folder.
