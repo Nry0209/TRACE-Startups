@@ -1,6 +1,6 @@
 # TRACE Sri Lanka — Startup Ecosystem Directory
 
-A full-stack React + Node.js/Express directory web application showcasing startups associated with **TRACE Sri Lanka** ([trace.lk](https://www.trace.lk)). The backend parses a maintained CSV (`Startups.csv`) or live Google Sheet CSV export, strictly strips all personal contact and financial columns on the server, and serves clean public startup profiles to a responsive React showcase.
+A full-stack React + Node.js/Express directory web application showcasing startups associated with **TRACE Sri Lanka** ([trace.lk](https://www.trace.lk)). The backend parses a maintained CSV (`Startups.csv`) or live Google Sheet CSV export,  serves clean public startup profiles to a responsive React showcase.
 
 ---
 
